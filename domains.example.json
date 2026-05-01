@@ -1,0 +1,23 @@
+{
+  "project": "Example Domain Watchlist",
+  "domains": [
+    {
+      "name": "Example",
+      "domain": "example.com",
+      "url": "https://example.com",
+      "expected_status": [200],
+      "warn_cert_days": 30,
+      "critical_cert_days": 7,
+      "timeout": 5
+    },
+    {
+      "name": "IANA",
+      "domain": "iana.org",
+      "url": "https://www.iana.org",
+      "expected_status": [200],
+      "warn_cert_days": 30,
+      "critical_cert_days": 7,
+      "timeout": 5
+    }
+  ]
+}
